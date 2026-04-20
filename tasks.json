@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "npm",
+			"script": "dev",
+			"path": "portfolio-app-vite",
+			"problemMatcher": [],
+			"label": "npm: dev - portfolio-app-vite",
+			"detail": "vite"
+		}
+	]
+}
